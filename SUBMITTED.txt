@@ -1,0 +1,6 @@
+submission: 01a23347-1a2e-70d9-a4dc-c037a5fa7c6e
+competition: u-hamsyh-the-dinner-table-argument-line-7ea9b9b1
+repo: https://github.com/shelbyxxx1/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1-entry
+commit: 9bfa450c76806c0f24cf77250032038fe5a36808
+submitted_at: 2026-12-01T20:23:47Z
+line: Brownies should never have nuts; dessert is no place for tiny furniture to interrupt the chocolate.
